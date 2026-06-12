@@ -1,0 +1,6 @@
+{
+  "name": "Kiosk Layanan Cetak",
+  "description": "Sistem Kiosk Cetak Mandiri Dokumen & Foto dengan Dashboard Admin Multi-Role dan Integrasi QRIS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
